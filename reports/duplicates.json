@@ -1,0 +1,23 @@
+[
+  {
+    "cluster_id": 1,
+    "members": [
+      {
+        "path": "/var/www/html/projects/image-comparator/.venv/lib/python3.12/site-packages/skimage/data/chessboard_GRAY.png",
+        "size_bytes": 418,
+        "width": 256,
+        "height": 256,
+        "phash": 9247297774952972373,
+        "dhash": 6531726500807662245
+      },
+      {
+        "path": "/var/www/html/projects/image-comparator/.venv/lib/python3.12/site-packages/skimage/data/chessboard_RGB.png",
+        "size_bytes": 1127,
+        "width": 256,
+        "height": 256,
+        "phash": 9247297774952972373,
+        "dhash": 6531726500807662245
+      }
+    ]
+  }
+]

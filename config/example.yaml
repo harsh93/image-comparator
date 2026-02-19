@@ -1,0 +1,40 @@
+roots:
+  - .
+
+include_extensions:
+  - ".jpg"
+  - ".jpeg"
+  - ".png"
+  - ".webp"
+
+hashing:
+  target_size: 256
+  grayscale: true
+  phash_bits: 64
+  dhash_bits: 64
+  max_hamming_distance: 8
+
+ssim:
+  enabled: true
+  threshold: 0.95
+
+deletion:
+  mode: "dry_run"  # one of: dry_run, trash, delete
+  trash_dir: ".image_dedup_trash"
+  rollback_manifest: ".image_dedup_rollback.json"
+
+logging:
+  level: "INFO"
+  json: true
+
+multiprocessing:
+  enabled: true
+  workers: null   # null => auto
+
+thresholds:
+  strict_phash_distance: 4
+  relaxed_phash_distance: 8
+  ssim_threshold: 0.95
+
+report_dir: "reports"
+

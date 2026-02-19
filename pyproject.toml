@@ -1,0 +1,33 @@
+[build-system]
+requires = ["setuptools>=68", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "local-image-dedup"
+version = "0.1.0"
+description = "Offline, CLI-based local image deduplication system with perceptual hashing and SSIM validation."
+requires-python = ">=3.11"
+authors = [
+  { name = "Image Dedup System", email = "noreply@example.com" }
+]
+readme = "README.md"
+license = { text = "MIT" }
+dependencies = [
+  "Pillow>=10.0.0",
+  "imagehash>=4.3.1",
+  "PyYAML>=6.0.0",
+  "scikit-image>=0.22.0",
+]
+
+[project.optional-dependencies]
+dev = [
+  "pytest>=8.0.0",
+  "mypy>=1.8.0",
+]
+
+[project.scripts]
+image-dedup = "image_dedup.cli.main:main"
+
+[tool.setuptools.packages.find]
+where = ["src"]
+

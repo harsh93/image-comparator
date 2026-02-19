@@ -1,0 +1,3 @@
+cluster_id,path,size_bytes,width,height,phash,dhash
+1,/var/www/html/projects/image-comparator/.venv/lib/python3.12/site-packages/skimage/data/chessboard_GRAY.png,418,256,256,9247297774952972373,6531726500807662245
+1,/var/www/html/projects/image-comparator/.venv/lib/python3.12/site-packages/skimage/data/chessboard_RGB.png,1127,256,256,9247297774952972373,6531726500807662245
